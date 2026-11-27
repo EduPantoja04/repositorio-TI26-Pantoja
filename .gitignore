@@ -1,0 +1,38 @@
+# Apoyo personal para la defensa (no versionar)
+docs/notas_presentacion_defensa.md
+
+# Entornos virtuales y Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Datos crudos voluminosos (descargar desde Kaggle; ver README)
+data/raw/*.csv
+data/raw/*.zip
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Sistema operativo e IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Archivos temporales / locales
+*.log
+.env
+.env.*
+!.env.example
