@@ -23,6 +23,14 @@ data/raw/*.zip
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 
+# Artefactos procesados pesados (se regeneran con 02_preprocessing.ipynb)
+data/processed/*.joblib
+data/processed/*.pkl
+data/processed/*.npy
+data/processed/*.csv
+!data/processed/preprocessing_meta.json
+!data/processed/README.md
+
 # Sistema operativo e IDE
 .DS_Store
 Thumbs.db
