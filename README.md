@@ -15,7 +15,13 @@ Proyecto **LI22 — Tecnologías Emergentes I** (Universidad del Valle).
 ```text
 ├── data/raw/          # CSV crudo (NO se sube a Git; ~46 MB)
 ├── data/processed/    # Datos preparados
-├── notebooks/         # 01 EDA … 06 comparación (.ipynb en el repo)
+├── notebooks/
+│   ├── 01_EDA.ipynb
+│   ├── 02_preprocessing.ipynb
+│   ├── 03_supervised_model.ipynb      # Naive Bayes
+│   ├── 04_unsupervised_model.ipynb    # PCA
+│   ├── 05_reinforcement_learning.ipynb # DQN
+│   └── 06_model_comparison.ipynb
 ├── docs/              # Plan, informe y presentación
 ├── requirements.txt   # Dependencias Python
 └── .gitignore
