@@ -40,29 +40,14 @@ Proyecto **LI22 — Tecnologías Emergentes I** (Universidad del Valle).
 
 También puedes correr todo en local con Jupyter + `requirements.txt`. Lo importante para la rúbrica es el **código versionado en GitHub**, no dónde lo ejecutaste.
 
-### Abrir en Colab (ejemplo)
+### Dataset desde el explorador de archivos
 
-```python
-# Celda 1 — clonar repo (público) o subir el .ipynb manualmente
-# !git clone https://github.com/EduPantoja04/repositorio-TI26-Pantoja.git
-# %cd repositorio-TI26-Pantoja
-# !pip install -r requirements.txt
+Los notebooks buscan el CSV en rutas habituales. **Si no lo encuentran**, abren el explorador:
 
-# Celda 2 — ruta al CSV (ajusta según cómo lo subas)
-# Opción A: archivo subido a /content/
-DATA_PATH = "/content/Telecom_customer_churn.csv"
-# Opción B: Google Drive montado
-# from google.colab import drive
-# drive.mount("/content/drive")
-# DATA_PATH = "/content/drive/MyDrive/.../Telecom_customer_churn.csv"
+- **Google Colab:** `files.upload()` (elige el archivo en tu PC).
+- **Local (Windows/Jupyter):** diálogo `tkinter` para adjuntar el `.csv`.
 
-# Opción C: local / clone con data/raw
-# DATA_PATH = "data/raw/Telecom_customer_churn.csv"
-
-import pandas as pd
-df = pd.read_csv(DATA_PATH)  # separador por defecto: coma
-df.shape
-```
+No hace falta pegar la ruta a mano: ejecuta la celda de carga y adjunta `Telecom_customer churn.csv` cuando te lo pida.
 
 ## Dataset
 
